@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Bakery — an escape room above the clouds</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage" aria-label="Dawn Bakery escape room">
+  <header id="hud">
+    <div id="brand"><span id="brandSun">☀</span> DAWN BAKERY <small>escape the sky bakery before sunrise</small></div>
+    <div id="locks" aria-label="locks"></div>
+    <div id="clockHud">00:00</div>
+    <button id="hintBtn" type="button">Hint <kbd>H</kbd></button>
+    <button id="restartBtn" type="button">Restart <kbd>R</kbd></button>
+  </header>
+  <section id="roomWrap">
+    <svg id="room" viewBox="0 0 1280 568" role="img" aria-label="A pastel bakery at dawn with a cat chef and a giant round oven door"></svg>
+    <div id="panel" hidden></div>
+    <div id="banner" hidden></div>
+  </section>
+  <footer id="tray">
+    <div id="say" aria-live="polite"></div>
+    <div id="inventory" aria-label="inventory"></div>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
